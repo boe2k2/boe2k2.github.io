@@ -1,0 +1,22 @@
+/* Reset stile */
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: black;
+    color: white;
+    
+}
+body {
+    border: 1px solid red;
+}
+#header{
+    display: flex;
+}
+#main{
+    display: flex;
+}
+div {
+    border: 1px solid red;
+}
+
