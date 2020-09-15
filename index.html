@@ -7,30 +7,35 @@
     <title>Web CV | Andrea Boerio</title>
 </head>
 <body>
-    <div id="topBar">Curriculum VItae</div>
+    <div id="topBar"><h3>Curriculum Vitae</h></div>
     <div id="header" class="header">
         <!-- Immagine caricata in modo da occupare tutta la larghezza disponibile.
         Il div che la contiene si aggiorna in altezza di conseguenza.
         (migliorabile) -->
         <div id="picture" style="height: fit-content;">
             <!-- Personal Picture -->
-            <img style="width:100%; vertical-align:top;" src="/img/myPicture.jpg" title="Personal Picture" alt="Personal Picture">
+            <img style="width:100%; vertical-align:top;" src="img/myPicture.jpg" title="Personal Picture" alt="Personal Picture">
         </div>
-        <div id="banner">Main Title - Banner</div>
+        <div id="banner"><h1>Andrea Boerio</h1></div>
     </div>
     <div id="main">
         <div id="leftPanel">
-            <div id="personalInfo">Personl Info</div>
-            <div id="languages">Languages</div>
-            <div id="itSkills">IT Skills</div>
+            <div id="personalInfo"><h4>Personal Info</h4></div>
+            <div id="languages"><h4>Languages</h4></div>
+            <div id="itSkills"><h4>IT Skills</h4></div>
         </div>
         <div id="rightPanel">
-            <div id="summary">Profile summary</div>
-            <div id="workXp"> Work Experience
-                <div id="current">Current</div>
-                <div id="previous">Previous
+            <div id="summary"><h4>Profile summary</h4></div>
+            <div id="workXp"> <h4>Work Experience</h4>
+                <div id="current"><i>Current</i></div>
+                <div class="details" id="previous"><i>Previous</i>
                     <dl>
-                        <dt>Dal... all...
+                        <dt>Dal... al...
+                            <dd>attività1</dd>
+                            <dd>attività</dd>
+                            <dd>ultima attività</dd>
+                        </dt>
+                        <dt>Dal... al...
                             <dd>attività1</dd>
                             <dd>attività</dd>
                             <dd>ultima attività</dd>
@@ -45,6 +50,6 @@
         </div>
     </div>
     <div id="authorization">Authorization for use of information</div>
-    <div id="bottomBar">Bottom Menu</div>
+    <div id="bottomBar"><h3>Bottom Menu</h3></div>
 </body>
 </html>
