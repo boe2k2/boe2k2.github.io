@@ -28,8 +28,23 @@ div {
 }
 #picture{
     background-image: url(/img/myPicture.jpg);
-    /**background-size: contain;**/
-    background-size:cover;
+    background-size: contain;
     background-repeat: no-repeat;
     background-position: left top;
+    border-radius: px;
+}
+dt{
+    font-weight: bold;
+}
+dd:hover {
+    font-weight: bold;
+}
+
+dd:before {
+    content: " -";
+}
+
+ol{
+    list-style: lower-alpha;
+    list-style-type: lower-alpha;
 }
