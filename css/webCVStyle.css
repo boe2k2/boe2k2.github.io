@@ -20,19 +20,26 @@ div {
     border: 1px solid red;
 }
 #picture, #leftPanel{
-    width: 300px;
-    height: 300px;
+    width: 30%;
+    /* height: 400px; */
 }
 #banner, #rightPanel{
-    width:700px;
+    width:70%;
 }
 #picture{
+    /*border-radius: 5px;*/
+
+    /*NB con le opzioni seguenti sto settando uno sfondo,
+    non sto gestendo un oggetto immagine
     background-image: url(/img/myPicture.jpg);
     background-size: contain;
     background-repeat: no-repeat;
-    background-position: left top;
-    border-radius: px;
+    background-position: left top;*/
 }
+
+/**
+
+unordered list (ul)
 dt{
     font-weight: bold;
 }
@@ -48,3 +55,4 @@ ol{
     list-style: lower-alpha;
     list-style-type: lower-alpha;
 }
+**/
