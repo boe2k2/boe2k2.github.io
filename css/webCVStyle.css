@@ -3,50 +3,56 @@
     margin: 0px;
     padding: 0px;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    /* background-color:#2E151B; */
     background-color:#272727;
+    /*background-color: rgba(0,0,0,0.5);*/
     color: white;    
 }
 body {
-    margin: 20px;
     padding: 20px;    
-    border: 2px solid #14A76C;
+    border: 4px solid #747474;
+    /* border: 4px solid #14A76C; */
     border-radius: 30px;
     max-width:1200px;
     margin: auto;
-    margin-top: 30px;
-}
-div{
-    margin: 2px;
-    padding: 10px;
-    border: 2px solid #14A76C;
-}
-div div {
-    margin: 2px;
-    padding: 10px;
-    border: 2px solid #747474;
+    margin-top: 10px;
 }
 #topBar{
     border-radius: 20px 20px 0px 0px;
     text-align: center;
     padding: 10px;
+    border: solid #747474;
 }
-#header, #main{
+#header, #main {
+    /* margin: 5px; */
     display: flex;
-    /* border-radius: 20px; */
     margin-top: 5px;
+    padding: 5px;
+    border: solid #747474;
 }
 #picture {
+    margin: 5px;
+    padding: 10px;
     width: 200px;
-    border-radius: 15px 0px 0px 15px;
     padding: 15px;
+    /* border-radius: 15px 0px 0px 15px;
+    border: solid #747474; */
 }
 #banner{
     /* width:80%; */
+    margin: 5px;
+    padding: 10px;
     flex-grow: 100;
     text-align: center;
-    border-radius: 0px 15px 15px 0px;
+    /* border-radius: 0px 15px 15px 0px;
+    border: solid #747474; */
 }
+#rightPanel, #leftPanel {
+    margin: 5px;
+    padding: 10px;
+    border: solid #747474;
+}
+
+
 #leftPanel{
     width: 30%;
     border-radius: 15px 0 0 15px;
@@ -56,28 +62,40 @@ div div {
     border-radius: 0px 15px 15px 0px;
 }
 
-#authorization{
-/*     border-radius: 20px; */
+.details{
+    margin: 5px;
+    padding: 10px;
+/*     border: 2px solid #747474; */
+}
+
+dt{
     margin-top: 10px;
+}
+
+dt::before{   
+    content: "-- ";    
+}
+dd:before {
+    content: "---- ";
+}
+
+#authorization{
+    margin-top: 5px;
+    padding: 10px;
     text-align: center;
+    border: solid #747474;
 
 }
 
 #bottomBar{
-    border-radius: 0px 0px 20px 20px;
-    margin-top: 10px;
+    margin-top: 5px;
     padding: 10px;
     text-align: center;
+    border: solid #747474;
+    border-radius: 0px 0px 20px 20px;
 }
 
-dt::before{   
-    content: "-- ";
-    
-}
 
-dd:before {
-    content: "---- ";
-}
 
 /**
 
