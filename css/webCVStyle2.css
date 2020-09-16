@@ -1,0 +1,132 @@
+/* Bozze palette colori per sito
+https://www.websitex5.com/it/risorse/blog/?abbinare-colori-sito-web
+http://paletton.com/#uid=1000u0k00ez09qd01kb027Z2m0u 
+*/
+
+/* Reset stile */
+/* {
+    margin: 0px;
+    padding: 0px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color:white;
+    background-color: rgba(0,0,0,0.5);
+    color: black;
+        
+}*/
+
+body{
+    background-color:white;
+}
+
+#page {
+    padding: 20px;    
+    border: 2px solid #747474;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #a1a1a150;
+    max-width:1200px;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.greyBand {
+    border-top: 2px solid #747474;
+    border-bottom: 2px solid #747474;
+    background-color: #a1a1a183;
+}
+
+.vertPanel {
+    border-top: 2px solid #747474;
+    border-bottom: 2px solid #747474;
+    background-color: #a1a1a183;
+}
+
+#topBar{
+    text-align: center;
+    padding: 10px;
+}
+
+#picture {
+    margin: 5px;
+    padding: 10px;
+    width: 200px;
+    padding: 15px;
+}
+#banner{
+    margin: 5px;
+    padding: 10px;
+    flex-grow: 100;
+    text-align: center;
+}
+
+#header, #main {
+    display: flex;
+    margin-top: 5px;
+    padding: 0px;
+}
+
+#rightPanel {
+    margin-left: 5px;
+    padding: 10px;    
+}
+#leftPanel {
+    margin-right: 5px;
+    padding: 10px;    
+}
+#leftPanel{
+    width: 30%;
+}
+#rightPanel{
+    width:70%;
+}
+
+.details{
+    margin: 5px;
+    padding: 10px;
+/*     border: 2px solid #747474; */
+}
+
+dt{
+    margin-top: 10px;
+}
+
+dt::before{   
+    content: "-- ";    
+}
+dd:before {
+    content: "---- ";
+}
+
+#authorization{
+    margin-top: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+#bottomBar{
+    margin-top: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+hr{
+    border: 1px solid #747474;
+}
+
+
+/**
+
+unordered list (ul)
+dt{
+    font-weight: bold;
+}
+dd:hover {
+    font-weight: bold;
+}
+
+
+
+ol{
+    list-style: lower-alpha;
+    list-style-type: lower-alpha;
+}
+**/

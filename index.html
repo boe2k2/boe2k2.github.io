@@ -1,142 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/webCVStyle.css">
+    <link rel="stylesheet" href="css/webCVStyle2.css">
     <title>Web CV | Andrea Boerio</title>
 </head>
+
 <body>
-    <div id="topBar"><h3>Top Menu & Navbar</h></div>
-    <div id="header" class="header">
-        <!-- Immagine caricata in modo da occupare tutta la larghezza disponibile.
+    <div id="page">
+        <div class="greyBand" id="topBar">
+            <h3>Top Menu & Navbar</h>
+        </div>
+        <div id="header" class="header, greyBand">
+            <!-- Immagine caricata in modo da occupare tutta la larghezza disponibile.
         Il div che la contiene si aggiorna in altezza di conseguenza.
         (migliorabile) -->
-        <div id="picture" style="height: fit-content;">
-            <!-- Personal Picture -->
-            <img style="width:100%; vertical-align:top;" src="img/myPicture.jpg" title="Personal Picture" alt="Personal Picture">
-        </div>
-        <div id="banner">
-            <h1>Andrea Boerio</h1>
-            <hr>
-            <h2>Curriculum Vitae</h2>
-        </div>
-    </div>
-    <div id="main">
-        <div id="leftPanel">
-            <div class="details" id="personalInfo">
-                <h4>Personal Info</h4>
-                <hr>
-                <pre>
-
-
-
-                </pre>
+            <div id="picture" style="height: fit-content;">
+                <!-- Personal Picture -->
+                <img style="width:100%; vertical-align:top;" src="img/myPicture.jpg" title="Personal Picture"
+                    alt="Personal Picture">
             </div>
-            <div class="details" id="languages">
-                <h4>Languages</h4>
+            <div id="banner">
+                <h1>Andrea Boerio</h1>
                 <hr>
-                <pre>
-
-
-
-                </pre>
-            </div>
-            <div class="details" id="itSkills">
-                <h4>IT Skills</h4>
-                <hr>
-                <pre>
-
-
-
-
-                </pre>
+                <h2>Curriculum Vitae</h2>
             </div>
         </div>
-        <div id="rightPanel">
-            <div class="details" id="summary">
-                <h4>Profile summary</h4>
-                <hr>
-                <pre>
-
-
-
-                </pre>
-            </div>
-            <div class="details" id="workXp">
-                <h4>Work Experience</h4>
-                <hr>
-                <div class="details" id="current">
-                    <i>Current</i>
+        <div id="main">
+            <div class="vertPanel" id="leftPanel">
+                <div class="details" id="personalInfo">
+                    <h4>Personal Info</h4>
                     <hr>
-                    <dt>From... to...
+                    <pre>
+
+
+
+                </pre>
+                </div>
+                <div class="details" id="languages">
+                    <h4>Languages</h4>
+                    <hr>
+                    <pre>
+
+
+
+                </pre>
+                </div>
+                <div class="details" id="itSkills">
+                    <h4>IT Skills</h4>
+                    <hr>
+                    <pre>
+
+
+
+
+                </pre>
+                </div>
+            </div>
+            <div class="vertPanel" id="rightPanel">
+                <div class="details" id="summary">
+                    <h4>Profile summary</h4>
+                    <hr>
+                    <pre>
+
+
+
+                </pre>
+                </div>
+                <div class="details" id="workXp">
+                    <h4>Work Experience</h4>
+                    <hr>
+                    <div class="details" id="current">
+                        <i>Current</i>
+                        <hr>
+                        <dt>From... to...
                         <dd>Job title</dd>
                         <dd>Company</dd>
                         <dd>Job description</dd>
                         <pre>
                         </pre>
+                    </div>
+                    <div class="details" id="previous">
+                        <i>Previous</i>
+                        <hr>
+                        <dl>
+                            <dt>From...
+                            <dd>Job title</dd>
+                            <dd>Company</dd>
+                            <dd>Job description</dd>
+                            <pre>
+                            </pre>
+                            </dt>
+                            <dt>From... to...
+                            <dd>Job title</dd>
+                            <dd>Company</dd>
+                            <dd>Job description</dd>
+                            <pre>
+                            </pre>
+                            </dt>
+                        </dl>
+                    </div>
                 </div>
-                <div class="details" id="previous">
-                    <i>Previous</i>
+                <div class="details" id="education">
+                    Education
                     <hr>
-                    <dl>
-                        <dt>From... 
-                            <dd>Job title</dd>
-                            <dd>Company</dd>
-                            <dd>Job description</dd>
-                            <pre>
-                            </pre>
-                        </dt>
-                        <dt>From... to...
-                            <dd>Job title</dd>
-                            <dd>Company</dd>
-                            <dd>Job description</dd>
-                            <pre>
-                            </pre>
-                        </dt>
-                    </dl>
+                    <pre>
+
+
+                </pre>
                 </div>
-            </div>
-            <div class="details" id="education">
-                Education
-                <hr>
-                <pre>
+                <div class="details" id="certification">
+                    Certifications - Credentials
+                    <hr>
+                    <pre>
 
 
                 </pre>
-            </div>
-            <div class="details" id="certification">
-                Certifications - Credentials
-                <hr>
-                <pre>
-
-                    
-                </pre>
-            </div>
-            <div class="details" id="pmSkills">
-                Project Management Skills
-                <hr>
-                <pre>
+                </div>
+                <div class="details" id="pmSkills">
+                    Project Management Skills
+                    <hr>
+                    <pre>
 
 
                 </pre>
-            </div>
-            <div class="details" id="hobbies">Hobbies 
-                <hr>
-                <pre>
+                </div>
+                <div class="details" id="hobbies">Hobbies
+                    <hr>
+                    <pre>
 
 
                 </pre>
+                </div>
             </div>
         </div>
-    </div>
-    <div id="authorization">
-        Authorization for use of information 
-        <hr>
-        <pre>
+        <div class="greyBand" id="authorization">
+            Authorization for use of information
+            <hr>
+            <pre>
 
         </pre>
+        </div>
+        <div class="greyBand" id="bottomBar">
+            <h3>Bottom Menu</h3>
+        </div>
     </div>
-    <div id="bottomBar"><h3>Bottom Menu</h3></div>
 </body>
+
 </html>

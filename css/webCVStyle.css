@@ -1,33 +1,40 @@
+/* Bozze palette colori per sito
+https://www.websitex5.com/it/risorse/blog/?abbinare-colori-sito-web
+http://paletton.com/#uid=1000u0k00ez09qd01kb027Z2m0u 
+*/
+
 /* Reset stile */
 *{
     margin: 0px;
     padding: 0px;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
     background-color:#272727;
     /*background-color: rgba(0,0,0,0.5);*/
-    color: white;    
+    color: yellow;
+        
 }
 body {
     padding: 20px;    
-    border: 4px solid #747474;
+    border: 2px solid #747474;
     /* border: 4px solid #14A76C; */
     border-radius: 30px;
     max-width:1200px;
     margin: auto;
     margin-top: 10px;
 }
+
 #topBar{
     border-radius: 20px 20px 0px 0px;
     text-align: center;
     padding: 10px;
-    border: solid #747474;
+    border: 2px solid #747474;
 }
 #header, #main {
     /* margin: 5px; */
     display: flex;
     margin-top: 5px;
     padding: 5px;
-    border: solid #747474;
+    border: 2px solid #747474;
 }
 #picture {
     margin: 5px;
@@ -49,7 +56,7 @@ body {
 #rightPanel, #leftPanel {
     margin: 5px;
     padding: 10px;
-    border: solid #747474;
+    border: 2px solid #747474;
 }
 
 
@@ -83,7 +90,7 @@ dd:before {
     margin-top: 5px;
     padding: 10px;
     text-align: center;
-    border: solid #747474;
+    border: 2px solid #747474;
 
 }
 
@@ -91,10 +98,13 @@ dd:before {
     margin-top: 5px;
     padding: 10px;
     text-align: center;
-    border: solid #747474;
+    border: 2px solid #747474;
     border-radius: 0px 0px 20px 20px;
 }
 
+hr{
+    border: 1px solid #747474;
+}
 
 
 /**
