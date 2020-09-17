@@ -3,29 +3,25 @@ https://www.websitex5.com/it/risorse/blog/?abbinare-colori-sito-web
 http://paletton.com/#uid=1000u0k00ez09qd01kb027Z2m0u 
 */
 
-/* Reset stile */
-/* {
-    margin: 0px;
-    padding: 0px;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
-    background-color:white;
-    background-color: rgba(0,0,0,0.5);
-    color: black;
-        
-}*/
 
 body{
     background-color:white;
+    color: black;
 }
 
-#page {
-    padding: 20px;    
-    border: 2px solid #747474;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
-    background-color: #a1a1a150;
-    max-width:1200px;
-    margin: auto;
+dt{
     margin-top: 10px;
+}
+
+dt::before{   
+    content: "-- ";    
+}
+dd:before {
+    content: "---- ";
+}
+
+hr{
+    border: 1px solid black;
 }
 
 .greyBand {
@@ -35,9 +31,25 @@ body{
 }
 
 .vertPanel {
-    border-top: 2px solid #747474;
-    border-bottom: 2px solid #747474;
+    border-right: 2px solid #747474;
+    border-left: 2px solid #747474;
     background-color: #a1a1a183;
+}
+
+.details{
+    margin: 5px;
+    padding: 10px;
+/*     border: 2px solid #747474; */
+}
+
+#page {
+    padding: 20px;    
+    border: 2px solid #747474;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #a1a1a150;
+    max-width:1200px;
+    margin: auto;
+    margin-top: 10px;   
 }
 
 #topBar{
@@ -58,9 +70,42 @@ body{
     text-align: center;
 }
 
-#header, #main {
+#bannerName {
+    font-size: 40px;
+    font-weight: normal;
+    padding: 0px;
+    margin: 0px;
+    text-align: right;
+    /* border: 1px solid; */   
+}
+
+#bannerTitle {
+    height:50%;
+    font-size: 50px;
+    font-weight: normal;
+    padding: 0px;
+    margin: 0px;
+    text-align: right;
+/*     border: 1px solid; */
+}
+
+#updatedOn{
+    height:auto;
+    position: bottom;
+    font-style: italic;
+    text-align: right;
+    /* border: 1px solid; */
+}
+
+#header {
     display: flex;
-    margin-top: 5px;
+    margin-top: 10px;
+    padding: 0px;
+}
+
+#main {
+    display: flex;
+    margin-top: 10px;
     padding: 0px;
 }
 
@@ -79,23 +124,6 @@ body{
     width:70%;
 }
 
-.details{
-    margin: 5px;
-    padding: 10px;
-/*     border: 2px solid #747474; */
-}
-
-dt{
-    margin-top: 10px;
-}
-
-dt::before{   
-    content: "-- ";    
-}
-dd:before {
-    content: "---- ";
-}
-
 #authorization{
     margin-top: 10px;
     padding: 10px;
@@ -108,25 +136,4 @@ dd:before {
     text-align: center;
 }
 
-hr{
-    border: 1px solid #747474;
-}
 
-
-/**
-
-unordered list (ul)
-dt{
-    font-weight: bold;
-}
-dd:hover {
-    font-weight: bold;
-}
-
-
-
-ol{
-    list-style: lower-alpha;
-    list-style-type: lower-alpha;
-}
-**/
