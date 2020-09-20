@@ -6,7 +6,7 @@ http://paletton.com/#uid=1000u0k00ez09qd01kb027Z2m0u
 
 body{
     background-color:white;
-    color: black;
+    color: #333333;
 }
 
 dt{
@@ -21,19 +21,22 @@ dd:before {
 }
 
 hr{
-    border: 1px solid black;
+    border: 1px solid #747474;
 }
 
 .greyBand {
+    /* border-top: 2px solid #1f1f8a; */
     border-top: 2px solid #747474;
     border-bottom: 2px solid #747474;
-    background-color: #a1a1a183;
+    background-color: white;
+    /* background-color: #a1a1a183; */
 }
 
 .vertPanel {
     border-right: 2px solid #747474;
     border-left: 2px solid #747474;
-    background-color: #a1a1a183;
+    background-color: white;
+    /* background-color: #a1a1a183; */
 }
 
 .details{
@@ -42,11 +45,18 @@ hr{
 /*     border: 2px solid #747474; */
 }
 
+.details p::first-letter{
+    margin-left: 10px;
+    font-weight: bold;
+}
+
 #page {
     padding: 20px;    
     border: 2px solid #747474;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
-    background-color: #a1a1a150;
+    font-family:Arial, Helvetica, sans-serif;
+    /* font-family:Verdana, Geneva, Tahoma, sans-serif; */
+    /* background-color: #a1a1a150; */
+    background-color: #a1a1a134;
     max-width:1200px;
     margin: auto;
     margin-top: 10px;   
@@ -76,6 +86,7 @@ hr{
     padding: 0px;
     margin: 0px;
     text-align: right;
+    color: midnightblue;
     /* border: 1px solid; */   
 }
 
