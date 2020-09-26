@@ -17,12 +17,12 @@
             <!-- Immagine caricata in modo da occupare tutta la larghezza disponibile.
         Il div che la contiene si aggiorna in altezza di conseguenza.
         (migliorabile) -->
-            <div id="picture" style="height: fit-content;">
+            <div id="picture">
                 <!-- Personal Picture -->
                 <img usemap="#myPictureMap" style="width:100%; vertical-align:top;" src="img/myPicture.jpg"
                     title="Personal Picture" alt="Personal Picture">
                 <map name="myPictureMap" id="myPictureMap">
-                <area shape="rect" coords="25,25,150,150" href="http://www.google.it" alt="google">
+                    <area shape="rect" coords="25,25,150,150" href="http://www.google.it" alt="google">
                 </map>
             </div>
             <div id="banner">
@@ -36,13 +36,21 @@
         <div id="main">
             <div class="vertPanel" id="leftPanel">
                 <div class="details" id="personalInfo">
-                    <h4>Personal Info</h4>
+                    <h4 style="
+                    font-size: 20px;
+                    color: gold;
+                    background-color: #A1A1A1;
+                    ">
+                        Personal Info</h4>
                     <hr>
                     <pre>
-
-
-
-                </pre>
+Surname:		Boerio	
+Name:			Andrea
+Date of birth:		24/02/1975
+Place of birth:		Torino
+Nationality:		Italian
+Other:			Driving Licence A3/B , Car Owner, Valid passport
+                    </pre>
                 </div>
                 <div class="details" id="languages">
                     <h4>Languages</h4>

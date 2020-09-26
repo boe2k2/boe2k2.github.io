@@ -28,7 +28,8 @@ hr{
     /* border-top: 2px solid #1f1f8a; */
     border-top: 2px solid #747474;
     border-bottom: 2px solid #747474;
-    background-color: white;
+    background-color: white ;
+    
     /* background-color: #a1a1a183; */
 }
 
@@ -64,18 +65,24 @@ hr{
 
 #topBar{
     text-align: center;
-    padding: 10px;
+    font-size: 20px;
+    font-weight: normal;
+    color: gold;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    background-color: #A1A1A1;
+    background-clip:content-box;
 }
 
 #picture {
     margin: 5px;
-    padding: 10px;
+    padding: 5px;
     width: 200px;
-    padding: 15px;
+    /* height: fit-content; */
 }
 #banner{
     margin: 5px;
-    padding: 10px;
+    padding: 5px;
     flex-grow: 100;
     text-align: center;
 }
@@ -86,7 +93,8 @@ hr{
     padding: 0px;
     margin: 0px;
     text-align: right;
-    color: midnightblue;
+    color: gold;
+    background-color: #A1A1A1;
     /* border: 1px solid; */   
 }
 
@@ -122,17 +130,13 @@ hr{
 
 #rightPanel {
     margin-left: 5px;
-    padding: 10px;    
+    padding: 10px;
+    width:70%;    
 }
 #leftPanel {
     margin-right: 5px;
-    padding: 10px;    
-}
-#leftPanel{
-    width: 30%;
-}
-#rightPanel{
-    width:70%;
+    padding: 10px;
+    width: 30%;    
 }
 
 #authorization{
