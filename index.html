@@ -158,7 +158,9 @@
     <div style="margin-bottom:20px">
         Opt1: List from Web
         <select id="csvSelector">
-            <option value="hsk_vocab.csv">hsk_vocab.csv</option>
+            <option value="hsk_vocab_500_parole.csv">hsk_vocab_500_parole.csv</option>
+            <option value="hsk_vocab_contiene_i_100_caratteri_da_scrivere.csv">hsk_vocab_contiene_i_100_caratteri_da_scrivere.csv</option>
+            <option value="hsk_vocab_contiene_solo_i_100_caratteri_da_scrivere.csv">hsk_vocab_contiene_solo_i_100_caratteri_da_scrivere.csv</option>
         </select>
 
         <button onclick="loadSelectedCSV()">
@@ -270,7 +272,7 @@
 
         </div>
 
-        <div id="card" class="card" onclick="flipCard()">
+        <div id="card" class="card" ondblclick="flipCard()">
 
             <div id="front">
 

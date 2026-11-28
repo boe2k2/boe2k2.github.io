@@ -1,0 +1,149 @@
+﻿id,level,hanzi,pinyin,english
+1,HSK1,爱,ài,to love
+2,HSK1,八,bā,eight
+3,HSK1,爸爸,bàba,dad
+6,HSK1,百,bǎi,hundred
+7,HSK1,半,bàn,half; semi
+11,HSK1,边,biān,side; suffix indicating direction
+13,HSK1,不,bù,"not, no"
+15,HSK1,不要,búyào,"don't, not want"
+17,HSK1,茶,chá,tea
+25,HSK1,大,dà,big
+26,HSK1,大家,dàjiā,everyone
+27,HSK1,大学,dàxué,university
+28,HSK1,大学生,dàxuéshēng,university student
+30,HSK1,的,de,possessive or modifying particle
+33,HSK1,点,diǎn,measure word for small round things
+44,HSK1,对,duì,"correct, right; toward, for"
+46,HSK1,多,duō,"many, much"
+47,HSK1,多少,duōshao,"how many, how much"
+48,HSK1,儿子,érzi,son
+49,HSK1,二,èr,two
+55,HSK1,分,fēn,minute
+59,HSK1,哥哥,gēge,older brother
+60,HSK1,个,gè,measure word for general objects
+63,HSK1,工作,gōngzuò,work; to work
+66,HSK1,国,guó,country
+67,HSK1,还,hái,"still, also"
+69,HSK1,汉语,Hànyǔ,Chinese language
+70,HSK1,汉字,Hànzì,Chinese character
+71,HSK1,好,hǎo,good
+78,HSK1,和,hé,"and, with"
+79,HSK1,很,hěn,very
+80,HSK1,后,hòu,"behind, later"
+82,HSK1,会,huì,can; be able to
+85,HSK1,几,jǐ,how many; a few
+86,HSK1,家,jiā,"home, family"
+87,HSK1,家人,jiārén,family member
+91,HSK1,叫,jiào,to be called; to call
+92,HSK1,姐姐,jiějie,older sister
+93,HSK1,今年,jīnnián,this year
+94,HSK1,今天,jīntiān,today
+95,HSK1,九,jiǔ,nine
+102,HSK1,可以,kěyǐ,"can, may; okay"
+104,HSK1,口,kǒu,mouth
+106,HSK1,来,lái,to come
+108,HSK1,了,le,completed action particle
+111,HSK1,两,liǎng,two
+113,HSK1,六,liù,six
+114,HSK1,妈妈,māma,mom
+115,HSK1,吗,ma,question particle
+122,HSK1,没有,méiyǒu,to not have
+124,HSK1,们,men,plural suffix
+130,HSK1,名字,míngzi,name
+136,HSK1,那,nà,that
+137,HSK1,那边,nàbiān,over there
+138,HSK1,那个,nàge,that one
+140,HSK1,那儿,nàr,there
+142,HSK1,男,nán,male
+146,HSK1,你,nǐ,you
+147,HSK1,你好,nǐ hǎo,hello
+148,HSK1,你们,nǐmen,you plural
+149,HSK1,年,nián,year
+152,HSK1,女,nǚ,female
+153,HSK1,女儿,nǚ’ér,daughter
+160,HSK1,七,qī,seven
+167,HSK1,去,qù,to go
+168,HSK1,去年,qùnián,last year
+170,HSK1,人,rén,person
+172,HSK1,日,rì,sun
+173,HSK1,三,sān,three
+175,HSK1,上,shàng,"up, above"
+178,HSK1,上午,shàngwǔ,morning
+179,HSK1,上学,shàngxué,to go to school
+180,HSK1,少,shǎo,"few, little"
+182,HSK1,什么,shénme,what
+184,HSK1,十,shí,ten
+186,HSK1,时间,shíjiān,time
+188,HSK1,是,shì,to be
+190,HSK1,书,shū,book
+196,HSK1,说,shuō,"to speak, to say"
+198,HSK1,四,sì,four
+199,HSK1,岁,suì,measure word for age
+200,HSK1,他,tā,"he, him"
+202,HSK1,她,tā,"she, her"
+203,HSK1,他们,tāmen,they
+205,HSK1,她们,tāmen,they
+207,HSK1,天,tiān,day
+211,HSK1,同学,tóngxué,classmate
+221,HSK1,我,wǒ,I
+222,HSK1,我们,wǒmen,we
+223,HSK1,五,wǔ,five
+226,HSK1,下,xià,"down, below"
+230,HSK1,下午,xiàwǔ,afternoon
+232,HSK1,现在,xiànzài,now
+234,HSK1,小,xiǎo,small
+236,HSK1,小时,xiǎoshí,hour
+237,HSK1,小学,xiǎoxué,primary school
+238,HSK1,小学生,xiǎoxuéshēng,primary school student
+240,HSK1,写,xiě,to write
+247,HSK1,学,xué,"to learn, to study"
+248,HSK1,学生,xuéshēng,student
+249,HSK1,学习,xuéxí,to study
+252,HSK1,要,yào,"to want, to need"
+253,HSK1,也,yě,"also, too"
+254,HSK1,一,yī,one
+258,HSK1,一半,yíbàn,half
+259,HSK1,一下,yíxià,"once, a little"
+261,HSK1,一点儿,yìdiǎnr,"a little, a bit"
+263,HSK1,有,yǒu,"to have, to exist"
+264,HSK1,有的,yǒude,some of them
+265,HSK1,有点儿,yǒudiǎnr,"a little, slightly"
+269,HSK1,月,yuè,"month, moon"
+271,HSK1,在,zài,to be at
+279,HSK1,这,zhè,this
+280,HSK1,这边,zhèbiān,here
+281,HSK1,这个,zhège,this one
+283,HSK1,这儿,zhèr,here
+289,HSK1,中国,Zhōngguó,China
+290,HSK1,中文,Zhōngwén,Chinese language
+291,HSK1,中午,zhōngwǔ,noon
+292,HSK1,中学,zhōngxué,middle school
+293,HSK1,中学生,zhōngxuéshēng,middle school student
+296,HSK1,字,zì,"character, script"
+302,HSK2,爱好,àihào,to like; hobby
+309,HSK2,比,bǐ,to compare; than
+314,HSK2,长,cháng,long
+327,HSK2,打,dǎ,"to hit, to play"
+333,HSK2,地,de,adverbial particle
+336,HSK2,点,diǎn,to order; point
+344,HSK2,个子,gèzi,"height, stature"
+347,HSK2,过,guò,to pass; to cross
+348,HSK2,过来,guòlái,to come over
+349,HSK2,过年,guònián,celebrate New Year
+350,HSK2,过去,guòqù,to go over
+351,HSK2,过,guo,experience particle
+352,HSK2,还是,háishi,still; or
+366,HSK2,间,jiān,room measure word
+404,HSK2,名,míng,name; measure word
+406,HSK2,那么,nàme,so; then
+425,HSK2,上来,shànglái,to come up
+427,HSK2,上去,shàngqù,to go up
+430,HSK2,生日,shēngrì,birthday
+431,HSK2,时,shí,"time, moment"
+454,HSK2,为什么,wèi shénme,why
+458,HSK2,下来,xiàlái,to come down
+460,HSK2,下去,xiàqù,to go down
+471,HSK2,一会儿,yíhuìr,a while
+480,HSK2,有时,yǒushí,sometimes
+488,HSK2,这么,zhème,so; like this
