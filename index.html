@@ -2,196 +2,976 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/webCVStyle2.css">
-    <title>Web CV | Andrea Boerio</title>
+
+    <title>HSK Flashcards</title>
+
+    <style>
+        :root {
+            --bg: #f0f2f5;
+            --card: #ffffff;
+            --text: #222;
+            --accent: #1976d2;
+        }
+
+        body.dark {
+            --bg: #121212;
+            --card: #1f1f1f;
+            --text: #f8f8f8;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header {
+            background: var(--accent);
+            color: white;
+            padding: 15px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .controls {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 10px;
+        }
+
+        input,
+        select,
+        button {
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        .card {
+
+            margin-top: 20px;
+
+            background: var(--card);
+
+            min-height: 320px;
+
+            border-radius: 14px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+            box-shadow: 0 4px 12px rgba(0, 0, 0, .2);
+
+            padding: 20px;
+        }
+
+        .card.flagged {
+            border: 4px solid gold;
+        }
+
+        .hanzi {
+            font-size: 72px;
+        }
+
+        .pinyin {
+            font-size: 26px;
+            margin-top: 12px;
+        }
+
+        .translation {
+            margin-top: 12px;
+            font-size: 24px;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .stats {
+            margin-top: 20px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table th,
+        table td {
+            border: 1px solid #ccc;
+            padding: 8px;
+        }
+
+        .search-box {
+            margin-top: 15px;
+        }
+
+        .search-box input {
+            width: 300px;
+        }
+
+        .hanzi {
+            font-size: 72px;
+        }
+
+        .front-text {
+            font-size: 56px;
+        }
+    </style>
+
 </head>
 
 <body>
-    <div id="page">
-        <div class="greyBand" id="topBar">
-            Top Menu & Navbar - New CheckSave
-            <header>
-                <nav>
-                    <ul>
-                        <li>Home</li>
-                        <li><a href="linkTest.html">Link Test</a></li>
-                        <li>Gallery</li>
-                        <li>Contact</li>
-                    </ul>
-                </nav>
-            </header>
-        </div>
-        <div id="header" class="header, greyBand">
-            <!-- Immagine caricata in modo da occupare tutta la larghezza disponibile.
-        Il div che la contiene si aggiorna in altezza di conseguenza.
-        (migliorabile) -->
-            <div id="picture">
-                <!-- Personal Picture -->
-                <img usemap="#myPictureMap" style="width:100%; vertical-align:top;" src="img/myPicture.jpg"
-                    title="Personal Picture" alt="Personal Picture">
-                <map name="myPictureMap" id="myPictureMap">
-                    <area shape="rect" coords="25,25,150,150" href="http://www.google.it" alt="google">
-                </map>
-            </div>
-            <div id="banner">
-                <p id="bannerName">Andrea Boerio</p>
-                <hr>
-                <p id="bannerTitle">CURRICULUM VITAE</P>
-                <p id="updatedOn"> Last update on September, 30<small>th</small> 2020</p>
 
-            </div>
-        </div>
-        <div id="main">
-            <div class="vertPanel" id="leftPanel">
-                <div class="details" id="personalInfo">
-                    <h4 style="
-                    font-size: 20px;
-                    color: gold;
-                    background-color: #A1A1A1;
-                    ">
-                        Personal Info</h4>
-                    <hr>
-                    <table class="leftPanelTable">
-                        <!-- <caption>Personal Information</caption> -->
-                        <colgroup>
-                            <col class="firstCol">
-                        </colgroup>
-                        <thead></thead>
-                        <tbody>
-                            <tr>
-                                <td>Surname</td>
-                                <td>Boerio</td>
-                            </tr>
-                            <tr>
-                                <td>Name</td>
-                                <td>Andrea</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                    <pre>
-Surname:Boerio	
-Name:Andrea
-Date of birth:24/02/1975
-Place of birth:Torino
-Nationality:Italian
-Other:Driving Licence A3/B , Car Owner, Valid passport
-                    </pre>
-                </div>
-                <div class="details" id="languages">
-                    <h4>Languages</h4>
-                    <hr>
-                    <pre>
+    <header>
+        <h1>HSK Flashcards</h1>
+    </header>
 
+    <div style="margin-bottom:20px">
 
+        <input type="file" id="csvFile" accept=".csv">
 
-                </pre>
-                </div>
-                <div class="details" id="itSkills">
-                    <h4>IT Skills</h4>
-                    <hr>
-                    <p>HTML5 and CSS: basic knowledge. This page is used
-                        to test skills being improved by continuous learning.</P>
-                    <img style="width: 40%; float:right;" src="img/myLogoSmall.png" alt="logo">
-                    <p>Graphic design: basic knowledge.
-                        Traning ongoing on vector graphics with Inkscape,
-                        used to prepare the logo on this right. </p>
-                    <blockquote>
-                        <p>Confluence and Jira administrator.
-                        Personalization with Scriptrunner.
-                        </p>
-                    </blockquote>
-                </div>
-            </div>
-            <div class="vertPanel" id="rightPanel">
-                <div class="details" id="summary">
-                    <h4>Profile summary</h4>
-                    <hr>
-                    <pre>
+        <button onclick="loadSelectedCSV()">
+            Load CSV
+        </button>
 
-
-
-                </pre>
-                </div>
-                <div class="details" id="workXp">
-                    <h4>Work Experience</h4>
-                    <hr>
-                    <div class="details" id="current">
-                        <i>Current</i>
-                        <hr>
-                        <dt>From... to...
-                        <dd>Job title</dd>
-                        <dd>Company</dd>
-                        <dd>Job description</dd>
-                        <pre>
-                        </pre>
-                    </div>
-                    <div class="details" id="previous">
-                        <i>Previous</i>
-                        <hr>
-                        <dl>
-                            <dt>From...
-                            <dd>Job title</dd>
-                            <dd>Company</dd>
-                            <dd>Job description</dd>
-                            <pre>
-                            </pre>
-                            </dt>
-                            <dt>From... to...
-                            <dd>Job title</dd>
-                            <dd>Company</dd>
-                            <dd>Job description</dd>
-                            <pre>
-                            </pre>
-                            </dt>
-                        </dl>
-                    </div>
-                </div>
-                <div class="details" id="education">
-                    Education
-                    <hr>
-                    <pre>
-
-
-                </pre>
-                </div>
-                <div class="details" id="certification">
-                    Certifications - Credentials
-                    <hr>
-                    <pre>
-
-
-                </pre>
-                </div>
-                <div class="details" id="pmSkills">
-                    Project Management Skills
-                    <hr>
-                    <pre>
-
-
-                </pre>
-                </div>
-                <div class="details" id="hobbies">Hobbies
-                    <hr>
-                    <pre>
-
-
-                </pre>
-                </div>
-            </div>
-        </div>
-        <div class="greyBand" id="authorization">
-            Authorization for use of information
-            <hr>
-            <pre>
-
-        </pre>
-        </div>
-        <div class="greyBand" id="bottomBar">
-            <h3>Bottom Menu</h3>
-        </div>
     </div>
+
+    <div class="container">
+
+        <div class="controls">
+
+            <select id="levelFilter">
+
+                <option value="ALL">All Levels</option>
+
+                <option value="HSK1">HSK1</option>
+
+                <option value="HSK2">HSK2</option>
+
+                <option value="FLAGGED">⭐ Flagged</option>
+
+                <option value="NOT_FLAGGED">✓ Not Flagged</option>
+
+            </select>
+
+            <select id="studyMode">
+
+                <option value="hanzi">
+                    Chinese → Full
+                </option>
+
+                <option value="pinyin">
+                    Pinyin → Full
+                </option>
+
+                <option value="english">
+                    English → Full
+                </option>
+
+            </select>
+
+            <input id="sessionSize" type="number" value="20" min="1">
+
+            <select id="orderMode">
+
+                <option value="random">
+                    Random
+                </option>
+
+                <option value="sequential">
+                    Sequential
+                </option>
+
+            </select>
+
+            <button onclick="startSession()">
+
+                Start Session
+
+            </button>
+
+            <button onclick="toggleTheme()">
+
+                Dark / Light
+
+            </button>
+
+        </div>
+
+        <div class="search-box">
+
+            <input id="searchInput" placeholder="Search Hanzi, Pinyin or English">
+
+            <button onclick="searchCards()">
+
+                Search
+
+            </button>
+
+        </div>
+
+        <div class="stats">
+
+            <div>
+                Total:
+                <span id="totalCards">0</span>
+            </div>
+
+            <div>
+                Current:
+                <span id="currentCard">0</span>
+            </div>
+
+            <div>
+                Flagged:
+                <span id="flaggedCount">0</span>
+            </div>
+
+        </div>
+
+        <div id="card" class="card" onclick="flipCard()">
+
+            <div id="front">
+
+                <div class="hanzi front-text">
+                    Loading...
+                </div>
+
+            </div>
+
+            <div id="back" class="hidden">
+
+                <div class="hanzi"></div>
+
+                <div class="pinyin"></div>
+
+                <div class="translation"></div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-buttons">
+
+            <button onclick="prevCard()">
+                ◀ Previous
+            </button>
+
+            <button onclick="nextCard()">
+                Next ▶
+            </button>
+
+            <button onclick="flipCard()">
+                Flip
+            </button>
+
+            <button id="flagBtn" onclick="toggleFlag()">
+
+                ⭐ Review Later
+
+            </button>
+
+            <button onclick="showFlagged()">
+
+                Show Flagged
+
+            </button>
+
+            <button onclick="exportFlags()">
+
+                Export Flags CSV
+
+            </button>
+
+        </div>
+
+        <div id="flaggedArea"></div>
+
+    </div>
+
+    <script>
+        /* ================================
+           DATI APPLICAZIONE
+           ================================ */
+
+        let allCards = [];
+
+        let sessionCards = [];
+
+        let current = 0;
+
+        let flipped = false;
+
+        let flags =
+            JSON.parse(
+                localStorage.getItem("hsk_flags")
+                ||
+                "[]"
+            );
+
+        /* ================================
+   LETTURA E PARSING CSV
+   ================================ */
+
+        function parseCSV(line) {
+
+            const out = [];
+
+            let current = "";
+
+            let inQuotes = false;
+
+            for (let char of line) {
+
+                if (char === '"') {
+                    inQuotes = !inQuotes;
+                }
+
+                else if (
+                    char === ',' &&
+                    !inQuotes
+                ) {
+                    out.push(current);
+                    current = "";
+                }
+
+                else {
+                    current += char;
+                }
+            }
+
+            out.push(current);
+
+            return out;
+        }
+
+        function parseCSVContent(text) {
+
+            const rows =
+                text
+                    .trim()
+                    .split(/\r?\n/);
+
+            allCards = [];
+
+            for (
+                let i = 1;
+                i < rows.length;
+                i++
+            ) {
+
+                if (
+                    !rows[i].trim()
+                ) {
+                    continue;
+                }
+
+                const cols =
+                    parseCSV(rows[i]);
+
+                if (
+                    cols.length < 5
+                ) {
+                    continue;
+                }
+
+                allCards.push({
+
+                    id: cols[0],
+
+                    level: cols[1],
+
+                    hanzi: cols[2],
+
+                    pinyin: cols[3],
+
+                    english:
+                        cols
+                            .slice(4)
+                            .join(",")
+
+                });
+
+            }
+
+            document
+                .getElementById(
+                    "totalCards"
+                )
+                .textContent =
+                allCards.length;
+
+            updateFlagCounter();
+
+            /* ================================
+   GESTIONE SESSIONE
+   ================================ */
+
+            startSession();
+
+            alert(
+                `${allCards.length} cards loaded`
+            );
+        }
+
+        function loadSelectedCSV() {
+
+            const fileInput =
+                document.getElementById("csvFile");
+
+            const file =
+                fileInput.files[0];
+
+            if (!file) {
+
+                alert(
+                    "Select hsk_vocab.csv first"
+                );
+
+                return;
+            }
+
+            const reader =
+                new FileReader();
+
+            reader.onload = function (event) {
+
+                const text =
+                    event.target.result;
+
+                parseCSVContent(text);
+
+            };
+
+            reader.readAsText(
+                file,
+                "UTF-8"
+            );
+        }
+
+        function startSession() {
+
+            let level =
+                document
+                    .getElementById(
+                        "levelFilter"
+                    )
+                    .value;
+
+            let size =
+                parseInt(
+                    document
+                        .getElementById(
+                            "sessionSize"
+                        )
+                        .value
+                );
+
+            let order =
+                document
+                    .getElementById(
+                        "orderMode"
+                    )
+                    .value;
+
+            sessionCards =
+                allCards.filter(c => {
+
+                    if (level === "ALL")
+                        return true;
+
+                    if (level === "HSK1")
+                        return c.level === "HSK1";
+
+                    if (level === "HSK2")
+                        return c.level === "HSK2";
+
+                    if (level === "FLAGGED")
+                        return flags.includes(c.id);
+
+                    if (level === "NOT_FLAGGED")
+                        return !flags.includes(c.id);
+
+                    return true;
+
+                });
+
+            if (order === "random") {
+
+                sessionCards =
+                    [...sessionCards];
+
+                sessionCards.sort(
+                    () => Math.random() - 0.5
+                );
+
+            }
+
+            size =
+                Math.min(
+                    size,
+                    sessionCards.length
+                );
+
+            sessionCards =
+                sessionCards.slice(0, size);
+
+            current = 0;
+
+            renderCard();
+        }
+
+        function renderCard() {
+
+            if (
+                !sessionCards ||
+                sessionCards.length === 0
+            ) {
+                return;
+            }
+
+            const card =
+                sessionCards[current];
+
+            const studyMode =
+                document.getElementById(
+                    "studyMode"
+                ).value;
+
+            const frontElement =
+                document.querySelector(
+                    "#front .hanzi"
+                );
+
+            let frontValue = card.hanzi;
+
+            if (studyMode === "hanzi") {
+
+                frontValue = card.hanzi;
+
+                frontElement.style.fontSize =
+                    "100px";
+
+            }
+            else if (studyMode === "pinyin") {
+
+                frontValue = card.pinyin;
+
+                frontElement.style.fontSize =
+                    "56px";
+
+            }
+            else if (studyMode === "english") {
+
+                frontValue = card.english;
+
+                frontElement.style.fontSize =
+                    "56px";
+
+            }
+
+            frontElement.textContent =
+                frontValue;
+
+            document.querySelector(
+                "#back .hanzi"
+            ).textContent =
+                card.hanzi;
+
+            document.querySelector(
+                ".pinyin"
+            ).textContent =
+                card.pinyin;
+
+            document.querySelector(
+                ".translation"
+            ).textContent =
+                card.english;
+
+            flipped = false;
+
+            document
+                .getElementById(
+                    "front"
+                )
+                .classList.remove(
+                    "hidden"
+                );
+
+            document
+                .getElementById(
+                    "back"
+                )
+                .classList.add(
+                    "hidden"
+                );
+
+            document
+                .getElementById(
+                    "currentCard"
+                )
+                .textContent =
+                `${current + 1} / ${sessionCards.length}`;
+
+            updateFlagButton();
+        }
+
+        /* ================================
+   NAVIGAZIONE FLASHCARD
+   ================================ */
+
+        function flipCard() {
+
+            document
+                .getElementById(
+                    "front"
+                )
+                .classList.toggle(
+                    "hidden"
+                );
+
+            document
+                .getElementById(
+                    "back"
+                )
+                .classList.toggle(
+                    "hidden"
+                );
+        }
+
+        function nextCard() {
+
+            if (sessionCards.length === 0)
+                return;
+
+            current++;
+
+            if (
+                current >=
+                sessionCards.length
+            ) {
+                current = 0;
+            }
+
+            renderCard();
+        }
+
+        function prevCard() {
+
+            if (sessionCards.length === 0)
+                return;
+
+            current--;
+
+            if (current < 0) {
+
+                current =
+                    sessionCards.length - 1;
+            }
+
+            renderCard();
+        }
+        /* ================================
+           GESTIONE FLAG
+           ================================ */
+
+        function updateFlagCounter() {
+
+            document
+                .getElementById(
+                    "flaggedCount"
+                )
+                .textContent =
+                flags.length;
+        }
+
+        function updateFlagButton() {
+
+            if (
+                !sessionCards ||
+                sessionCards.length === 0
+            ) {
+                return;
+            }
+
+            const card =
+                sessionCards[current];
+
+            const btn =
+                document.getElementById(
+                    "flagBtn"
+                );
+
+            const cardBox =
+                document.getElementById(
+                    "card"
+                );
+
+            if (
+                flags.includes(card.id)
+            ) {
+
+                btn.textContent =
+                    "⭐ Flagged";
+
+                cardBox.classList.add(
+                    "flagged"
+                );
+
+            }
+
+            else {
+
+                btn.textContent =
+                    "⭐ Review Later";
+
+                cardBox.classList.remove(
+                    "flagged"
+                );
+
+            }
+        }
+
+        function toggleFlag() {
+
+            const card =
+                sessionCards[current];
+
+            if (
+                flags.includes(card.id)
+            ) {
+
+                flags =
+                    flags.filter(
+                        x => x !== card.id
+                    );
+
+            }
+
+            else {
+
+                flags.push(card.id);
+
+            }
+
+            localStorage.setItem(
+                "hsk_flags",
+                JSON.stringify(flags)
+            );
+
+            updateFlagCounter();
+
+            updateFlagButton();
+        }
+
+        function searchCards() {
+
+            const term =
+                document
+                    .getElementById(
+                        "searchInput"
+                    )
+                    .value
+                    .trim()
+                    .toLowerCase();
+
+            if (term === "") {
+
+                startSession();
+
+                return;
+            }
+
+            sessionCards =
+                allCards.filter(c =>
+
+                    c.hanzi.includes(term)
+
+                    ||
+
+                    c.pinyin
+                        .toLowerCase()
+                        .includes(term)
+
+                    ||
+
+                    c.english
+                        .toLowerCase()
+                        .includes(term)
+
+                );
+
+            current = 0;
+
+            renderCard();
+        }
+
+        function showFlagged() {
+
+            const cards =
+                allCards.filter(
+                    c =>
+                        flags.includes(c.id)
+                );
+
+            let html =
+                "<table>";
+
+            html +=
+                "<tr><th>HSK</th><th>Hanzi</th><th>Pinyin</th><th>English</th></tr>";
+
+            cards.forEach(c => {
+
+                html += `
+        <tr>
+            <td>${c.level}</td>
+            <td>${c.hanzi}</td>
+            <td>${c.pinyin}</td>
+            <td>${c.english}</td>
+        </tr>
+        `;
+
+            });
+
+            html += "</table>";
+
+            document
+                .getElementById(
+                    "flaggedArea"
+                )
+                .innerHTML =
+                html;
+        }
+
+        async function exportFlags() {
+
+            const cards =
+                allCards.filter(
+                    c => flags.includes(c.id)
+                );
+
+            let csv =
+                "id,level,hanzi,pinyin,english\n";
+
+            cards.forEach(c => {
+
+                csv +=
+                    `${c.id},${c.level},"${c.hanzi}","${c.pinyin}","${c.english}"\n`;
+
+            });
+
+            try {
+
+                const handle =
+                    await window.showSaveFilePicker({
+
+                        suggestedName:
+                            "flagged_cards.csv",
+
+                        types: [
+                            {
+                                description:
+                                    "CSV Files",
+
+                                accept: {
+                                    "text/csv":
+                                        [".csv"]
+                                }
+                            }]
+                    });
+
+                const writable =
+                    await handle.createWritable();
+
+                await writable.write(csv);
+
+                await writable.close();
+
+                alert(
+                    "File saved successfully"
+                );
+
+            }
+            catch (err) {
+
+                console.log(
+                    "Save cancelled",
+                    err
+                );
+
+            }
+        }
+
+        /* ================================
+   INTERFACCIA
+   ================================ */
+
+        function toggleTheme() {
+
+            document.body
+                .classList.toggle(
+                    "dark"
+                );
+        }
+
+        /* ================================
+   SHORTCUT TASTIERA
+   ================================ */
+
+        document.addEventListener(
+            "keydown",
+            e => {
+
+                if (e.code === "Space") {
+                    e.preventDefault();
+                    flipCard();
+                }
+
+                if (e.key === "ArrowRight")
+                    nextCard();
+
+                if (e.key === "ArrowLeft")
+                    prevCard();
+
+                if (e.key === "f")
+                    toggleFlag();
+            });
+
+        console.log(
+            "Waiting for CSV file..."
+        );
+
+    </script>
+
 </body>
 
 </html>

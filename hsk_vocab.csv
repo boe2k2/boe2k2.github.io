@@ -1,0 +1,501 @@
+id,level,hanzi,pinyin,english
+1,HSK1,爱,ài,to love
+2,HSK1,八,bā,eight
+3,HSK1,爸爸,bàba,dad
+4,HSK1,吧,ba,"particle indicating suggestion, confirmation, or hesitation"
+5,HSK1,白天,báitiān,daytime
+6,HSK1,百,bǎi,hundred
+7,HSK1,半,bàn,"half; semi"
+8,HSK1,包子,bāozi,steamed stuffed bun
+9,HSK1,杯子,bēizi,"cup, glass"
+10,HSK1,本,běn,"measure word for books"
+11,HSK1,边,biān,"side; suffix indicating direction"
+12,HSK1,病,bìng,"illness, disease; to be ill"
+13,HSK1,不,bù,"not, no"
+14,HSK1,不客气,bú kèqi,"you're welcome"
+15,HSK1,不要,búyào,"don't, not want"
+16,HSK1,菜,cài,"vegetable, dish"
+17,HSK1,茶,chá,tea
+18,HSK1,唱,chàng,to sing
+19,HSK1,超市,chāoshì,supermarket
+20,HSK1,车,chē,"vehicle, car"
+21,HSK1,吃,chī,to eat
+22,HSK1,出租车,chūzūchē,taxi
+23,HSK1,穿,chuān,to wear
+24,HSK1,打电话,dǎ diànhuà,to make a phone call
+25,HSK1,大,dà,big
+26,HSK1,大家,dàjiā,everyone
+27,HSK1,大学,dàxué,university
+28,HSK1,大学生,dàxuéshēng,university student
+29,HSK1,到,dào,to arrive
+30,HSK1,的,de,"possessive or modifying particle"
+31,HSK1,第,dì,"prefix for ordinal numbers"
+32,HSK1,弟弟,dìdi,younger brother
+33,HSK1,点,diǎn,"measure word for small round things"
+34,HSK1,店,diàn,"shop, store"
+35,HSK1,电话,diànhuà,"telephone, phone call"
+36,HSK1,电脑,diànnǎo,computer
+37,HSK1,电视,diànshì,television
+38,HSK1,电影,diànyǐng,"movie, film"
+39,HSK1,电影院,diànyǐngyuàn,cinema
+40,HSK1,东西,dōngxi,"thing, object"
+41,HSK1,都,dōu,"all, both"
+42,HSK1,读,dú,to read
+43,HSK1,读书,dúshū,to read a book
+44,HSK1,对,duì,"correct, right; toward, for"
+45,HSK1,对不起,duìbuqǐ,sorry
+46,HSK1,多,duō,"many, much"
+47,HSK1,多少,duōshao,"how many, how much"
+48,HSK1,儿子,érzi,son
+49,HSK1,二,èr,two
+50,HSK1,饭,fàn,"cooked rice, meal"
+51,HSK1,饭店,fàndiàn,restaurant
+52,HSK1,房间,fángjiān,room
+53,HSK1,非常,fēicháng,"very, extremely"
+54,HSK1,飞机,fēijī,airplane
+55,HSK1,分,fēn,minute
+56,HSK1,分钟,fēnzhōng,minute
+57,HSK1,高兴,gāoxìng,"happy, glad"
+58,HSK1,歌,gē,song
+59,HSK1,哥哥,gēge,older brother
+60,HSK1,个,gè,"measure word for general objects"
+61,HSK1,给,gěi,"to give; to, for"
+62,HSK1,公司,gōngsī,company
+63,HSK1,工作,gōngzuò,"work; to work"
+64,HSK1,狗,gǒu,dog
+65,HSK1,贵,guì,expensive
+66,HSK1,国,guó,country
+67,HSK1,还,hái,"still, also"
+68,HSK1,孩子,háizi,child
+69,HSK1,汉语,Hànyǔ,Chinese language
+70,HSK1,汉字,Hànzì,Chinese character
+71,HSK1,好,hǎo,good
+72,HSK1,好吃,hǎochī,"delicious, tasty"
+73,HSK1,好看,hǎokàn,good-looking
+74,HSK1,好听,hǎotīng,"pleasant to listen to"
+75,HSK1,好玩儿,hǎowánr,"fun, amusing"
+76,HSK1,号,hào,"number; measure word"
+77,HSK1,喝,hē,to drink
+78,HSK1,和,hé,"and, with"
+79,HSK1,很,hěn,very
+80,HSK1,后,hòu,"behind, later"
+81,HSK1,回,huí,"to return"
+82,HSK1,会,huì,"can; be able to"
+83,HSK1,火车,huǒchē,train
+84,HSK1,鸡蛋,jīdàn,egg
+85,HSK1,几,jǐ,"how many; a few"
+86,HSK1,家,jiā,"home, family"
+87,HSK1,家人,jiārén,family member
+88,HSK1,见,jiàn,to see
+89,HSK1,件,jiàn,"measure word for items"
+90,HSK1,饺子,jiǎozi,dumpling
+91,HSK1,叫,jiào,"to be called; to call"
+92,HSK1,姐姐,jiějie,older sister
+93,HSK1,今年,jīnnián,this year
+94,HSK1,今天,jīntiān,today
+95,HSK1,九,jiǔ,nine
+96,HSK1,觉得,juéde,"to feel, to think"
+97,HSK1,开,kāi,to open
+98,HSK1,开车,kāichē,to drive
+99,HSK1,看,kàn,"to see, to look"
+100,HSK1,看病,kànbìng,to see a doctor
+101,HSK1,看见,kànjiàn,to see
+102,HSK1,可以,kěyǐ,"can, may; okay"
+103,HSK1,课,kè,"class, lesson"
+104,HSK1,口,kǒu,"mouth"
+105,HSK1,块,kuài,"measure word for pieces or money"
+106,HSK1,来,lái,to come
+107,HSK1,老师,lǎoshī,teacher
+108,HSK1,了,le,"completed action particle"
+109,HSK1,冷,lěng,cold
+110,HSK1,里,lǐ,"inside, in"
+111,HSK1,两,liǎng,two
+112,HSK1,零,líng,zero
+113,HSK1,六,liù,six
+114,HSK1,妈妈,māma,mom
+115,HSK1,吗,ma,question particle
+116,HSK1,买,mǎi,to buy
+117,HSK1,卖,mài,to sell
+118,HSK1,忙,máng,"busy; to be busy"
+119,HSK1,猫,māo,cat
+120,HSK1,没关系,méi guānxi,"never mind, it's okay"
+121,HSK1,没事,méishì,"it doesn't matter"
+122,HSK1,没有,méiyǒu,"to not have"
+123,HSK1,妹妹,mèimei,younger sister
+124,HSK1,们,men,"plural suffix"
+125,HSK1,米饭,mǐfàn,cooked rice
+126,HSK1,面包,miànbāo,bread
+127,HSK1,面条儿,miàntiáor,noodles
+128,HSK1,明年,míngnián,next year
+129,HSK1,明天,míngtiān,tomorrow
+130,HSK1,名字,míngzi,name
+131,HSK1,哪,nǎ,which
+132,HSK1,哪个,nǎge,which one
+133,HSK1,哪里,nǎlǐ,where
+134,HSK1,哪儿,nǎr,where
+135,HSK1,哪些,nǎxiē,which ones
+136,HSK1,那,nà,that
+137,HSK1,那边,nàbiān,over there
+138,HSK1,那个,nàge,that one
+139,HSK1,那里,nàlǐ,there
+140,HSK1,那儿,nàr,there
+141,HSK1,那些,nàxiē,those
+142,HSK1,男,nán,male
+143,HSK1,男朋友,nánpéngyou,boyfriend
+144,HSK1,呢,ne,"question or continuation particle"
+145,HSK1,能,néng,"can, be able to"
+146,HSK1,你,nǐ,you
+147,HSK1,你好,nǐ hǎo,hello
+148,HSK1,你们,nǐmen,you plural
+149,HSK1,年,nián,year
+150,HSK1,您,nín,you
+151,HSK1,牛奶,niúnǎi,milk
+152,HSK1,女,nǚ,female
+153,HSK1,女儿,nǚ’ér,daughter
+154,HSK1,女朋友,nǚpéngyou,girlfriend
+155,HSK1,女士,nǚshì,"lady, Ms."
+156,HSK1,朋友,péngyou,friend
+157,HSK1,便宜,piányi,cheap
+158,HSK1,漂亮,piàoliang,beautiful
+159,HSK1,苹果,píngguǒ,apple
+160,HSK1,七,qī,seven
+161,HSK1,起床,qǐchuáng,to get up
+162,HSK1,千,qiān,thousand
+163,HSK1,前,qián,"front, before"
+164,HSK1,钱,qián,money
+165,HSK1,请,qǐng,please
+166,HSK1,请问,qǐngwèn,may I ask
+167,HSK1,去,qù,to go
+168,HSK1,去年,qùnián,last year
+169,HSK1,热,rè,hot
+170,HSK1,人,rén,person
+171,HSK1,认识,rènshi,"to know, to recognize"
+172,HSK1,日,rì,sun
+173,HSK1,三,sān,three
+174,HSK1,商店,shāngdiàn,"store, shop"
+175,HSK1,上,shàng,"up, above"
+176,HSK1,上班,shàngbān,to go to work
+177,HSK1,上课,shàngkè,to attend class
+178,HSK1,上午,shàngwǔ,morning
+179,HSK1,上学,shàngxué,to go to school
+180,HSK1,少,shǎo,"few, little"
+181,HSK1,谁,shéi/shuí,who
+182,HSK1,什么,shénme,what
+183,HSK1,生病,shēngbìng,to get sick
+184,HSK1,十,shí,ten
+185,HSK1,时候,shíhou,"moment, time"
+186,HSK1,时间,shíjiān,time
+187,HSK1,事,shì,"matter, thing"
+188,HSK1,是,shì,to be
+189,HSK1,手机,shǒujī,cell phone
+190,HSK1,书,shū,book
+191,HSK1,书店,shūdiàn,bookstore
+192,HSK1,水,shuǐ,water
+193,HSK1,水果,shuǐguǒ,fruit
+194,HSK1,睡,shuì,to sleep
+195,HSK1,睡觉,shuìjiào,to sleep
+196,HSK1,说,shuō,"to speak, to say"
+197,HSK1,说话,shuōhuà,to talk
+198,HSK1,四,sì,four
+199,HSK1,岁,suì,"measure word for age"
+200,HSK1,他,tā,"he, him"
+201,HSK1,它,tā,it
+202,HSK1,她,tā,"she, her"
+203,HSK1,他们,tāmen,they
+204,HSK1,它们,tāmen,they
+205,HSK1,她们,tāmen,they
+206,HSK1,太,tài,"too, extremely"
+207,HSK1,天,tiān,day
+208,HSK1,天气,tiānqì,weather
+209,HSK1,听,tīng,to listen
+210,HSK1,听见,tīngjiàn,to hear
+211,HSK1,同学,tóngxué,classmate
+212,HSK1,外,wài,"outside, exterior"
+213,HSK1,外边,wàibian,outside
+214,HSK1,玩,wán,to play
+215,HSK1,晚,wǎn,late
+216,HSK1,晚饭,wǎnfàn,dinner
+217,HSK1,晚上,wǎnshang,evening
+218,HSK1,喂,wèi,"hello (phone)"
+219,HSK1,问,wèn,to ask
+220,HSK1,问题,wèntí,question
+221,HSK1,我,wǒ,I
+222,HSK1,我们,wǒmen,we
+223,HSK1,五,wǔ,five
+224,HSK1,午饭,wǔfàn,lunch
+225,HSK1,喜欢,xǐhuan,to like
+226,HSK1,下,xià,"down, below"
+227,HSK1,下雨,xià yǔ,to rain
+228,HSK1,下班,xiàbān,to get off work
+229,HSK1,下课,xiàkè,to finish class
+230,HSK1,下午,xiàwǔ,afternoon
+231,HSK1,先生,xiānsheng,"Mr., husband"
+232,HSK1,现在,xiànzài,now
+233,HSK1,想,xiǎng,"to think, to want"
+234,HSK1,小,xiǎo,small
+235,HSK1,小朋友,xiǎopéngyǒu,"little friend, child"
+236,HSK1,小时,xiǎoshí,hour
+237,HSK1,小学,xiǎoxué,primary school
+238,HSK1,小学生,xiǎoxuéshēng,primary school student
+239,HSK1,些,xiē,"measure word for an indefinite amount"
+240,HSK1,写,xiě,to write
+241,HSK1,谢谢,xièxie,to thank
+242,HSK1,新,xīn,new
+243,HSK1,星期,xīngqī,week
+244,HSK1,星期日,xīngqīrì,Sunday
+245,HSK1,星期天,xīngqītiān,Sunday
+246,HSK1,休息,xiūxi,to rest
+247,HSK1,学,xué,"to learn, to study"
+248,HSK1,学生,xuéshēng,student
+249,HSK1,学习,xuéxí,to study
+250,HSK1,学校,xuéxiào,school
+251,HSK1,雪,xuě,snow
+252,HSK1,要,yào,"to want, to need"
+253,HSK1,也,yě,"also, too"
+254,HSK1,一,yī,one
+255,HSK1,衣服,yīfu,clothes
+256,HSK1,医生,yīshēng,doctor
+257,HSK1,医院,yīyuàn,hospital
+258,HSK1,一半,yíbàn,half
+259,HSK1,一下,yíxià,"once, a little"
+260,HSK1,椅子,yǐzi,chair
+261,HSK1,一点儿,yìdiǎnr,"a little, a bit"
+262,HSK1,一些,yìxiē,"some, a few"
+263,HSK1,有,yǒu,"to have, to exist"
+264,HSK1,有的,yǒude,some of them
+265,HSK1,有点儿,yǒudiǎnr,"a little, slightly"
+266,HSK1,有些,yǒuxiē,some
+267,HSK1,雨,yǔ,rain
+268,HSK1,元,yuán,yuan
+269,HSK1,月,yuè,"month, moon"
+270,HSK1,再,zài,"again, then"
+271,HSK1,在,zài,"to be at"
+272,HSK1,再见,zàijiàn,goodbye
+273,HSK1,早,zǎo,early
+274,HSK1,早饭,zǎofàn,breakfast
+275,HSK1,早上,zǎoshang,morning
+276,HSK1,怎么,zěnme,how
+277,HSK1,怎么样,zěnmeyàng,"how about"
+278,HSK1,找,zhǎo,to look for
+279,HSK1,这,zhè,this
+280,HSK1,这边,zhèbiān,here
+281,HSK1,这个,zhège,this one
+282,HSK1,这里,zhèlǐ,here
+283,HSK1,这儿,zhèr,here
+284,HSK1,这些,zhèxiē,these
+285,HSK1,真,zhēn,really
+286,HSK1,正在,zhèngzài,"in the process of"
+287,HSK1,只,zhī,"measure word for animals"
+288,HSK1,知道,zhīdào,to know
+289,HSK1,中国,Zhōngguó,China
+290,HSK1,中文,Zhōngwén,Chinese language
+291,HSK1,中午,zhōngwǔ,noon
+292,HSK1,中学,zhōngxué,middle school
+293,HSK1,中学生,zhōngxuéshēng,middle school student
+294,HSK1,住,zhù,"to live, to reside"
+295,HSK1,桌子,zhuōzi,"table, desk"
+296,HSK1,字,zì,"character, script"
+297,HSK1,昨天,zuótiān,yesterday
+298,HSK1,坐,zuò,to sit
+299,HSK1,做,zuò,"to do, to make"
+300,HSK1,做饭,zuò fàn,to cook
+301,HSK2,啊,a,"ah, oh"
+302,HSK2,爱好,àihào,"to like; hobby"
+303,HSK2,白色,báisè,white
+304,HSK2,班,bān,"class, team"
+305,HSK2,帮,bāng,to help
+306,HSK2,帮忙,bāngmáng,to help
+307,HSK2,包,bāo,"to wrap; bag"
+308,HSK2,本子,běnzi,notebook
+309,HSK2,比,bǐ,"to compare; than"
+310,HSK2,笔,bǐ,pen
+311,HSK2,别,bié,"don't"
+312,HSK2,不错,búcuò,"not bad"
+313,HSK2,不好意思,bù hǎoyìsi,"sorry; embarrassed"
+314,HSK2,长,cháng,long
+315,HSK2,车站,chēzhàn,station
+316,HSK2,出,chū,"to go out"
+317,HSK2,出国,chūguó,"to go abroad"
+318,HSK2,出来,chūlái,"to come out"
+319,HSK2,出门,chūmén,"to go out"
+320,HSK2,出去,chūqù,"to go out"
+321,HSK2,床,chuáng,bed
+322,HSK2,词,cí,"word, term"
+323,HSK2,次,cì,"occasion; time"
+324,HSK2,从,cóng,from
+325,HSK2,从小,cóngxiǎo,"from childhood"
+326,HSK2,错,cuò,"wrong, mistaken"
+327,HSK2,打,dǎ,"to hit, to play"
+328,HSK2,打车,dǎchē,"to take a taxi"
+329,HSK2,打开,dǎkāi,to open
+330,HSK2,但,dàn,"but, however"
+331,HSK2,但是,dànshì,"but, however"
+332,HSK2,得,de,"degree particle"
+333,HSK2,地,de,"adverbial particle"
+334,HSK2,等,děng,to wait
+335,HSK2,地铁,dìtiě,"subway, metro"
+336,HSK2,点,diǎn,"to order; point"
+337,HSK2,懂,dǒng,to understand
+338,HSK2,动,dòng,"to move"
+339,HSK2,饭馆,fànguǎn,restaurant
+340,HSK2,飞,fēi,to fly
+341,HSK2,高,gāo,"tall, high"
+342,HSK2,高中,gāozhōng,high school
+343,HSK2,告诉,gàosu,to tell
+344,HSK2,个子,gèzi,"height, stature"
+345,HSK2,跟,gēn,"with; and"
+346,HSK2,公交车,gōngjiāochē,bus
+347,HSK2,过,guò,"to pass; to cross"
+348,HSK2,过来,guòlái,"to come over"
+349,HSK2,过年,guònián,"celebrate New Year"
+350,HSK2,过去,guòqù,"to go over"
+351,HSK2,过,guo,"experience particle"
+352,HSK2,还是,háishi,"still; or"
+353,HSK2,黑色,hēisè,black
+354,HSK2,红茶,hóngchá,"black tea"
+355,HSK2,红色,hóngsè,red
+356,HSK2,后面,hòumiàn,"behind, back"
+357,HSK2,花,huā,"to spend"
+358,HSK2,花,huā,flower
+359,HSK2,画,huà,"to draw; painting"
+360,HSK2,坏,huài,"bad, broken"
+361,HSK2,回来,huílái,"to come back"
+362,HSK2,回去,huíqù,"to go back"
+363,HSK2,机场,jīchǎng,airport
+364,HSK2,机票,jīpiào,airplane ticket
+365,HSK2,记得,jìde,to remember
+366,HSK2,间,jiān,"room measure word"
+367,HSK2,教,jiāo,to teach
+368,HSK2,教室,jiàoshì,classroom
+369,HSK2,介绍,jièshào,to introduce
+370,HSK2,进,jìn,to enter
+371,HSK2,近,jìn,"near, close"
+372,HSK2,进来,jìnlái,"to come in"
+373,HSK2,进去,jìnqù,"to go in"
+374,HSK2,经常,jīngcháng,often
+375,HSK2,酒店,jiǔdiàn,hotel
+376,HSK2,就,jiù,"just, then"
+377,HSK2,咖啡,kāfēi,coffee
+378,HSK2,开始,kāishǐ,"to start; beginning"
+379,HSK2,开学,kāixué,"school starts"
+380,HSK2,考,kǎo,"to test; take an exam"
+381,HSK2,考试,kǎoshì,"exam; take an exam"
+382,HSK2,可能,kěnéng,"possible; may"
+383,HSK2,裤子,kùzi,pants
+384,HSK2,快,kuài,"fast; quickly"
+385,HSK2,快乐,kuàilè,"happy, joyful"
+386,HSK2,快要,kuàiyào,"soon, almost"
+387,HSK2,篮球,lánqiú,basketball
+388,HSK2,累,lèi,"tired"
+389,HSK2,离,lí,"to be away from"
+390,HSK2,里面,lǐmiàn,inside
+391,HSK2,楼,lóu,"building; floor"
+392,HSK2,路,lù,"road, path"
+393,HSK2,路上,lùshang,"on the road"
+394,HSK2,旅游,lǚyóu,"to travel"
+395,HSK2,绿茶,lǜchá,"green tea"
+396,HSK2,绿色,lǜsè,green
+397,HSK2,慢,màn,slow
+398,HSK2,没意思,méi yìsi,"boring, uninteresting"
+399,HSK2,每,měi,"every, each"
+400,HSK2,门,mén,"door, gate"
+401,HSK2,门口,ménkǒu,"doorway, entrance"
+402,HSK2,门票,ménpiào,ticket
+403,HSK2,面,miàn,"side, aspect"
+404,HSK2,名,míng,"name; measure word"
+405,HSK2,拿,ná,"to take, to hold"
+406,HSK2,那么,nàme,"so; then"
+407,HSK2,那样,nàyàng,"like that"
+408,HSK2,奶茶,nǎichá,"milk tea"
+409,HSK2,奶奶,nǎinai,grandmother
+410,HSK2,男孩儿,nánháir,boy
+411,HSK2,鸟,niǎo,bird
+412,HSK2,女孩儿,nǚháir,girl
+413,HSK2,旁边,pángbiān,side
+414,HSK2,跑,pǎo,to run
+415,HSK2,跑步,pǎobù,"jogging; to run"
+416,HSK2,票,piào,ticket
+417,HSK2,妻子,qīzi,wife
+418,HSK2,起来,qǐlái,"to get up"
+419,HSK2,前面,qiánmiàn,front
+420,HSK2,晴,qíng,"sunny, clear"
+421,HSK2,球,qiú,"ball, sphere"
+422,HSK2,让,ràng,"to let; allow"
+423,HSK2,肉,ròu,meat
+424,HSK2,商场,shāngchǎng,"shopping mall"
+425,HSK2,上来,shànglái,"to come up"
+426,HSK2,上面,shàngmiàn,"above, top"
+427,HSK2,上去,shàngqù,"to go up"
+428,HSK2,上网,shàngwǎng,"go online"
+429,HSK2,身体,shēntǐ,body
+430,HSK2,生日,shēngrì,birthday
+431,HSK2,时,shí,"time, moment"
+432,HSK2,事情,shìqing,"matter, affair"
+433,HSK2,手,shǒu,hand
+434,HSK2,手表,shǒubiǎo,"watch, wristwatch"
+435,HSK2,书包,shūbāo,"backpack, schoolbag"
+436,HSK2,舒服,shūfu,comfortable
+437,HSK2,送,sòng,"to give; send"
+438,HSK2,虽然,suīrán,although
+439,HSK2,所以,suǒyǐ,"so, therefore"
+440,HSK2,疼,téng,"painful, sore"
+441,HSK2,踢,tī,to kick
+442,HSK2,题,tí,"question, topic"
+443,HSK2,条,tiáo,"measure word for long objects"
+444,HSK2,跳舞,tiàowǔ,to dance
+445,HSK2,头,tóu,head
+446,HSK2,外国,wàiguó,"foreign country"
+447,HSK2,外面,wàimiàn,outside
+448,HSK2,完,wán,to finish
+449,HSK2,万,wàn,"ten thousand"
+450,HSK2,往,wǎng,"toward; to go"
+451,HSK2,网上,wǎngshang,online
+452,HSK2,忘,wàng,to forget
+453,HSK2,位,wèi,"measure word for people"
+454,HSK2,为什么,wèi shénme,why
+455,HSK2,希望,xīwàng,to hope
+456,HSK2,洗,xǐ,to wash
+457,HSK2,洗手间,xǐshǒujiān,"restroom, toilet"
+458,HSK2,下来,xiàlái,"to come down"
+459,HSK2,下面,xiàmiàn,"below, under"
+460,HSK2,下去,xiàqù,"to go down"
+461,HSK2,小孩儿,xiǎoháir,"child, kid"
+462,HSK2,小时候,xiǎoshíhou,childhood
+463,HSK2,笑,xiào,"to laugh; smile"
+464,HSK2,姓,xìng,"surname"
+465,HSK2,姓名,xìngmíng,"full name"
+466,HSK2,颜色,yánsè,color
+467,HSK2,眼睛,yǎnjing,eye
+468,HSK2,药,yào,"medicine, drug"
+469,HSK2,药店,yàodiàn,pharmacy
+470,HSK2,爷爷,yéye,grandfather
+471,HSK2,一会儿,yíhuìr,"a while"
+472,HSK2,已经,yǐjīng,already
+473,HSK2,一起,yìqǐ,together
+474,HSK2,意思,yìsi,"meaning, idea"
+475,HSK2,阴,yīn,cloudy
+476,HSK2,因为,yīnwèi,because
+477,HSK2,游,yóu,to swim
+478,HSK2,游泳,yóuyǒng,to swim
+479,HSK2,有意思,yǒu yìsi,interesting
+480,HSK2,有时,yǒushí,sometimes
+481,HSK2,右,yòu,right
+482,HSK2,右边,yòubian,right side
+483,HSK2,鱼,yú,fish
+484,HSK2,远,yuǎn,far
+485,HSK2,运动,yùndòng,"exercise; sports"
+486,HSK2,站,zhàn,"station; stand"
+487,HSK2,丈夫,zhàngfu,husband
+488,HSK2,这么,zhème,"so; like this"
+489,HSK2,这样,zhèyàng,"like this"
+490,HSK2,着,zhe,"ongoing action particle"
+491,HSK2,正,zhèng,"exactly; right"
+492,HSK2,周,zhōu,week
+493,HSK2,准备,zhǔnbèi,to prepare
+494,HSK2,自己,zìjǐ,oneself
+495,HSK2,走,zǒu,to walk
+496,HSK2,走路,zǒulù,to walk
+497,HSK2,足球,zúqiú,"soccer, football"
+498,HSK2,最,zuì,"most, -est"
+499,HSK2,左,zuǒ,left
+500,HSK2,左边,zuǒbian,left side
