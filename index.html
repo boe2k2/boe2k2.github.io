@@ -156,13 +156,20 @@
     </header>
 
     <div style="margin-bottom:20px">
-
+        <!--
         <input type="file" id="csvFile" accept=".csv">
 
         <button onclick="loadSelectedCSV()">
             Load CSV
         </button>
+         -->
+        <select id="csvSelector">
+            <option value="hsk_vocab.csv">hsk_vocab.csv</option>
+        </select>
 
+        <button onclick="loadSelectedCSV()">
+            Load Dataset
+        </button>
     </div>
 
     <div class="container">
@@ -306,11 +313,13 @@
 
             </button>
 
+            <!--
             <button onclick="exportFlags()">
 
                 Export Flags CSV
 
             </button>
+            -->
 
         </div>
 
@@ -443,6 +452,7 @@
             );
         }
 
+        /*
         function loadSelectedCSV() {
 
             const fileInput =
@@ -476,6 +486,22 @@
                 file,
                 "UTF-8"
             );
+        }
+        */
+        async function loadSelectedCSV() {
+
+            const fileName =
+                document.getElementById(
+                    "csvSelector"
+                ).value;
+
+            const response =
+                await fetch(fileName);
+
+            const text =
+                await response.text();
+
+            parseCSVContent(text);
         }
 
         function startSession() {
