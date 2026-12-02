@@ -159,24 +159,26 @@
         Opt1: List from Web
         <select id="csvSelector">
             <option value="hsk_vocab_500_parole.csv">hsk_vocab_500_parole.csv</option>
-            <option value="hsk_vocab_contiene_i_100_caratteri_da_scrivere.csv">hsk_vocab_contiene_i_100_caratteri_da_scrivere.csv</option>
-            <option value="hsk_vocab_contiene_solo_i_100_caratteri_da_scrivere.csv">hsk_vocab_contiene_solo_i_100_caratteri_da_scrivere.csv</option>
+            <option value="hsk_vocab_contiene_i_100_caratteri_da_scrivere.csv">
+                hsk_vocab_contiene_i_100_caratteri_da_scrivere.csv</option>
+            <option value="hsk_vocab_contiene_solo_i_100_caratteri_da_scrivere.csv">
+                hsk_vocab_contiene_solo_i_100_caratteri_da_scrivere.csv</option>
         </select>
 
         <button onclick="loadSelectedCSV()">
             Load Dataset
         </button>
-        
+
     </div>
-    
-    <div style="margin-bottom:20px">        
+
+    <div style="margin-bottom:20px">
         Opt2: List from Local PC
         <input type="file" id="csvFile" accept=".csv">
 
         <button onclick="loadLocalSelectedCSV()">
             Load CSV
         </button>
-        
+
     </div>
 
     <div class="container">
@@ -314,19 +316,27 @@
 
             </button>
 
+            <button onclick="flagAllSession()">
+                ⭐ Flag All Session
+            </button>
+
+            <button onclick="unflagAllSession()">
+                ❌ Unflag All Session
+            </button>
+
             <button onclick="showFlagged()">
 
                 Show Flagged
 
             </button>
 
-            
+
             <button onclick="exportFlags()">
 
                 Export Flags CSV
 
             </button>
-            
+
 
         </div>
 
@@ -459,7 +469,7 @@
             );
         }
 
-        
+
         function loadLocalSelectedCSV() {
 
             const fileInput =
@@ -494,7 +504,7 @@
                 "UTF-8"
             );
         }
-        
+
         async function loadSelectedCSV() {
 
             const fileName =
@@ -825,6 +835,48 @@
 
             updateFlagButton();
         }
+
+        function flagAllSession() {
+
+            sessionCards.forEach(card => {
+
+                if (!flags.includes(card.id)) {
+                    flags.push(card.id);
+                }
+
+            });
+
+            localStorage.setItem(
+                "hsk_flags",
+                JSON.stringify(flags)
+            );
+
+            updateFlagCounter();
+            updateFlagButton();
+        }
+
+
+        function unflagAllSession() {
+
+            const sessionIds =
+                sessionCards.map(
+                    card => card.id
+                );
+
+            flags =
+                flags.filter(
+                    id => !sessionIds.includes(id)
+                );
+
+            localStorage.setItem(
+                "hsk_flags",
+                JSON.stringify(flags)
+            );
+
+            updateFlagCounter();
+            updateFlagButton();
+        }
+
 
         function searchCards() {
 
